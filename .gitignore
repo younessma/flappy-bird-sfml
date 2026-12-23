@@ -1,0 +1,10 @@
+# Compiled binary & object files
+flappybird
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# Local score file
+highscore.dat
